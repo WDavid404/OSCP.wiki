@@ -54,16 +54,16 @@ smbclient //active.htb/Replication  (access a share dir as anonymous user)
 - `dig axfr @<DNS_IP>`
 
 139, 445/port SMB:
-`enum4linux $IP`
-`nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan $IP`
+- `enum4linux $IP`
+- `nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan $IP`
 
 rpc ports:
-`rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"
+- `rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"
 
 389/tcp LDAP
-`ldapsearch -H ldap://192.168.241.122  -x -s base namingcontexts `
-`ldapsearch -H ldap://192.168.241.122 -x -b"DC=hutch,DC=offsec"`
-`ldapsearch -x -H ldap://192.168.241.122 -D 'hutch\username' -w 'password' -b 'dc=hutch,dc=offsec' "(ms-MCS-AdmPwd=*)" ms-MCS-AdmPwd`
+- `ldapsearch -H ldap://192.168.241.122  -x -s base namingcontexts `
+- `ldapsearch -H ldap://192.168.241.122 -x -b"DC=hutch,DC=offsec"`
+- `ldapsearch -x -H ldap://192.168.241.122 -D 'hutch\username' -w 'password' -b 'dc=hutch,dc=offsec' "(ms-MCS-AdmPwd=*)" ms-MCS-AdmPwd`
 
 google for exploit
 - e.g. How to exploit port 6667
