@@ -25,6 +25,7 @@ snmpwalk -v 2c -c public 192.168.190.149 NET-SNMP-EXTEND-MIB::nsExtendOutputFull
 snmpbulkwalk -c public -v2c 192.168.182.149 . --》 里面包含的信息比autorecon的多。。比如password
 ```
 
+
 ftp via anonymouse
 - if we can login, try upload a reverse file .
 - the default dic for anonymouse connection is “/var/ftp” → may be useful in LFI attack
@@ -36,6 +37,7 @@ ftp via anonymouse
     
 53/port dns:
 - `dig axfr @<DNS_IP>`
+
 
 139, 445/port SMB:
 - `enum4linux $IP`
@@ -53,10 +55,12 @@ smbclient //active.htb/Replication  (access a share dir as anonymous user)
 rpc ports:
 - `rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"
 
+
 389/tcp LDAP
 - `ldapsearch -H ldap://192.168.241.122  -x -s base namingcontexts `
 - `ldapsearch -H ldap://192.168.241.122 -x -b"DC=hutch,DC=offsec"`
 - `ldapsearch -x -H ldap://192.168.241.122 -D 'hutch\username' -w 'password' -b 'dc=hutch,dc=offsec' "(ms-MCS-AdmPwd=*)" ms-MCS-AdmPwd`
+
 
 After login to SMB or FTP
 - try upload a reverse file 
@@ -68,6 +72,7 @@ After login to SMB or FTP
 google for exploit
 - e.g. How to exploit port 6667
 
+
 access web service via browser, 
 - check source code:   Title, credentials info,  cms version info, etc
 - check CMS version from Burp suite (response header or body),   help page, etc
@@ -75,8 +80,7 @@ access web service via browser,
 `
 check /robots.txt
 sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
- ` curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt
-`
+ ` curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt`
 
 
 feroxbuster/gobuster/ffuf/dirb for http service
