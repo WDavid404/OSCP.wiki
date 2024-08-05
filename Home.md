@@ -52,7 +52,7 @@ smbmap  -H <URL or IP>      //to show share dir list as anonymous user (e..g smb
 smbclient //active.htb/Replication  (access a share dir as anonymous user)
 
 ## list all files on a shared dir(e.g. Password Audit)
-smbclient \\\\$IP\\'Password Audit' -U resourced\\V.Ventz -c 'recurse;ls'
+smbclient //192.168.241.175/'Password Audit' --user='V.Ventz%HotelCalifornia194!' -c 'recurse;ls'
 ```
 
 rpc ports:
