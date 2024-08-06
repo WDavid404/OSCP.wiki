@@ -49,6 +49,7 @@ crackmapexec smb 192.168.50.242 -u john -p "password#12" --shares
 
 enum4linux -a target_ip
 smbmap  -H <URL or IP>      //to show share dir list as anonymous user (e..g smbmap -u jsmith -p password1 -d workgroup -H 192.168.0.1)
+smbmap -u null -p "" -H 192.168.198.55 -P 445 -r 2>&1 
 smbclient //active.htb/Replication  (access a share dir as anonymous user)
 
 ## list all files on a shared dir(e.g. Password Audit)
