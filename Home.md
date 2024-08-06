@@ -80,7 +80,9 @@ google for exploit
 access web service via browser, 
 - check source code:   Title, credentials info,  cms version info, etc
 - check CMS version from Burp suite (response header or body),   help page, etc
-- -- wordpress enumeration:   `wpscan --url http://xxxxxx -e u,t,p
+- -- wordpress enumeration:  
+      wpscan --url http://192.168.198.55/shenzi -e ap,at,u --plugins-detection aggressive -t 20
+
 `
 check /robots.txt
 sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
