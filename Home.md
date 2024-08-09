@@ -254,7 +254,8 @@ mimikatz # lsadump::dcsync /user:corp\<username>
 check history 
 `cat C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
 ` 
-
+show credential info
+`cmdkey /list`
 
 credential info in registry, etc
 ```
@@ -338,6 +339,9 @@ try `timeout 20 pspy64 -i 1000`
 find backup (.zip) file
 credential info in registry, etc
 ```
+# show credential info
+cmdkey /list
+
 # FOR DEFAULT USER
 (Get-ItemProperty -Path "HKLM:SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" -Name DefaultUserName -ErrorAction SilentlyContinue).DefaultUserName
 
