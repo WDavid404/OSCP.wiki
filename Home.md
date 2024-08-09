@@ -65,6 +65,8 @@ rpc ports:
 - `ldapsearch -H ldap://192.168.241.122 -x -b"DC=hutch,DC=offsec"`
 - `ldapsearch -x -H ldap://192.168.241.122 -D 'hutch\username' -w 'password' -b 'dc=hutch,dc=offsec' "(ms-MCS-AdmPwd=*)" ms-MCS-AdmPwd`
 
+For AD host
+- `GetNPUsers.py DC1.DC2/ -dc-ip $IP`
 
 After login to SMB or FTP
 - try upload a reverse file 
