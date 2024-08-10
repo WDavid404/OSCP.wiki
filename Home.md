@@ -354,5 +354,7 @@ interesting service
 we can also search SAM, SYSTEM file under windows/system32 folder
 then, crack them on kali -→ ` impacket-secretsdump -sam SAM -system SYSTEM LOCAL`
  
+`cmd.exe /c dir /a C:\` -> show hide files and folders.
+
 
 
