@@ -355,5 +355,8 @@ then, crack them on kali -→ ` impacket-secretsdump -sam SAM -system SYSTEM LOC
  
 `cmd.exe /c dir /a C:\` -> show hide files and folders.
 
+### 
+[PE]SeRestorePrivilege
+[PE]SeManageVolumePrivilege --> use [SeManageVolumeExploit.exe](https://github.com/CsEnox/SeManageVolumeExploit/releases/download/public/SeManageVolumeExploit.exe)
 
 
