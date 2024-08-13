@@ -59,7 +59,7 @@ rpc ports:
 - `rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"
 
 
-After login to SMB or FTP
+If we succcessfuly login to SMB or FTP
 - try upload a reverse file 
 -  we can also upload files with the same file name as we've known and see if we can get reverse shell from the target
 - -- e.g 
