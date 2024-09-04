@@ -40,9 +40,10 @@ ftp via anonymouse
 
 
 139, 445/port SMB:
-- `enum4linux $IP`
-- `nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan $IP`
 ```
+enum4linux $IP
+nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan $IP
+
 ### check share folders
 crackmapexec smb 192.168.50.242 --shares
 crackmapexec smb 192.168.50.242 -u john -p "password#12" --shares
