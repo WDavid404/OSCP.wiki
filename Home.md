@@ -82,10 +82,11 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
  ` curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt`
 
 
-feroxbuster/gobuster/ffuf/dirb for http service
+### feroxbuster/gobuster/ffuf/dirb for http service
 subdomain brute force: 
 - `sudo gobuster dir -w '/home/kali/Desktop/wordlists/dirbuster/directory-list-2.3-medium.txt' -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
-- `ffuf -c -w /usr/share/dnsrecon/subdomains-top1mil-5000.txt -u http://devvortex.htb/ -H "Host: FUZZ.devvortex.htb" -fw 5338 | grep --color=auto 200`
+To find subdomin using ffof
+ `ffuf -c -w /usr/share/dnsrecon/subdomains-top1mil-5000.txt -u http://devvortex.htb/ -H "Host: FUZZ.devvortex.htb" -fw 5338 | grep --color=auto 200`
 -→ after finding,  eidt /etc/hosts file and added this subdomain on the same line
 - search for zip, backup files: ` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
 
