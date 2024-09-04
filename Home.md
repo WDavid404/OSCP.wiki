@@ -84,6 +84,7 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
 
 ### feroxbuster/gobuster/ffuf/dirb for http service
 To find sub-dir/page: 
+- `gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.181.221 -t 5 -b 400,403,404`
 - `gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
 - `ffuf -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -t 100 -u http://$IP/FUZZ`
 To find subdomin using ffof
