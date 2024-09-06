@@ -342,6 +342,47 @@ try `timeout 20 pspy64 -i 1000`
 find backup (.zip) file
 credential info in registry, etc
 ```
+systeminfo
+
+///关键文件查找
+PS C:\Users\dave > Get-ChildItem -Path C:\Users -Include *log*,*backup*,*ini,*.txt,*.pdf,*.xls,*.xlsx,*.doc,*.docx -File -Recurse -ErrorAction SilentlyContinue
+///kdbx文件搜索
+Get-ChildItem -Path C:\ -Include *.kdbx -File -Recurse -ErrorAction SilentlyContinue
+
+///priv check
+whoami /priv
+
+//// List up services runing 运行的服务一览
+PS C:\Users\dave> Get-CimInstance -ClassName win32_service | Select Name,State,PathName | Where-Object {$_.State -like 'Running'}
+
+///提取某个service的info
+PS C:\Users\dave> Get-CimInstance -ClassName win32_service | Where-Object {$_.Name -like 'freeSWITCH'}
+
+## schedule task  task一览
+PS C:\Users\steve> schtasks /query /fo LIST /v | select-string "Task To Run:"
+PS c:\users\steve> get-scheduledtask
+
+## env variables
+echo $env:path ----> shows all path info without skip..
+Get-ChildItem -Path Env:
+Get-ChildItem -Path Env:PATH
+
+PS C:\Users\dave> Get-LocalGroupMember administrators
+
+PS C:\Users\dave> Get-History
+PS C:\Users\dave> (Get-PSReadlineOption).HistorySavePath
+PS C:\Users\dave> icacls "C:\xampp\apache\bin\httpd.exe"
+PS C:\Users\dave> icacls "C:\Program Files"
+PS C:\Users\dave> Restart-Service BetaService
+
+netstat -ano   --> find local port
+
+### pspy
+https://github.com/DominicBreuker/pspy
+
+target$ timeout 5m ./pspy64
+## This will run the pspy executable and then terminate it automatically after 5 minutes. Can do with seconds too, e.g. 180s.
+
 # show credential info
 cmdkey /list
 
