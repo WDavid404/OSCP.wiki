@@ -95,6 +95,10 @@ To find subdomin using ffof
 1. crack username and credentials (hash or password)
 2. get id_rsa 
 
+### get leak NTML hash
+`sudo responder -I tun0 -v`
+After uploading a file (e.g.malicious file to leak NTML hash), we can get NTML hash info in responder 
+
 ### get extra info from pdf, photos
 ```
 -  exiftool -a -u PDF_NAME.pdf
