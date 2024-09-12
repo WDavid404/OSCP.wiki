@@ -378,6 +378,9 @@ PS C:\Users\dave> Get-CimInstance -ClassName win32_service | Select Name,State,P
 ///提取某个service的info
 PS C:\Users\dave> Get-CimInstance -ClassName win32_service | Where-Object {$_.Name -like 'freeSWITCH'}
 
+///Check if Unquoted Service Path service exist
+wmic service get name,pathname |  findstr /i /v "C:\Windows\\" | findstr /i /v """    
+
 ## schedule task  task一览
 PS C:\Users\steve> schtasks /query /fo LIST /v | select-string "Task To Run:"
 PS c:\users\steve> get-scheduledtask
