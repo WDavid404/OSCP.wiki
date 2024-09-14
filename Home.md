@@ -332,24 +332,23 @@ find / -name cronlog 2>/dev/null          ----- check cron job log info
 find / -writable 2>/dev/null                
 find / -perm -o+w -type f 2>/dev/null | grep /proc -v        --- checck writable files under  /proc dir
 
+### search interesting files
+find / -name *backup*.zip -type f 2>/dev/null
+
 cd /home
-grep -rnH "password" .
+#grep -rnH "password" .
+grep -rinE '(password|username|user|pass|key|token|secret|admin|login|credentials)' .
 
 cd /var/www/
 grep -rnH "password" .
+#grep -rinE '(password|username|user|pass|key|api|token|secret|admin|login|credentials)' .
 
-find . -type f -exec ls -lsha {} + | grep -E -i '.secret|secret|token|key|api|password|user 
-
-find .dat file contains SHA string: 
- find /opt/ofbiz/runtime/data/derby/ofbiz/seg0 -type f -name “*.dat” -exec grep “SHA” {} \;
+#find .dat file contains SHA string: 
+find /opt/ofbiz/runtime/data/derby/ofbiz/seg0 -type f -name “*.dat” -exec grep “SHA” {} \;
  
- check if credentials stored in .bash_history
+#check if credentials stored in .bash_history
 find /home -name .bash_history -exec cat {} \;
 
-recursively grep all directories and subdirectories:
-grep -rnH "password" .  
-
-cat C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
 
 ``` 
 
@@ -370,6 +369,10 @@ systeminfo
 PS C:\Users\dave > Get-ChildItem -Path C:\Users -Include *log*,*backup*,*ini,*.txt,*.pdf,*.xls,*.xlsx,*.doc,*.docx -File -Recurse -ErrorAction SilentlyContinue
 ///kdbx文件搜索
 Get-ChildItem -Path C:\ -Include *.kdbx -File -Recurse -ErrorAction SilentlyContinue
+
+//check history
+cat C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
+
 
 ///priv check
 whoami /priv
