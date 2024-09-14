@@ -367,6 +367,11 @@ PS C:\Users\dave > Get-ChildItem -Path C:\Users -Include *log*,*backup*,*ini,*.t
 ///kdbx文件搜索
 Get-ChildItem -Path C:\ -Include *.kdbx -File -Recurse -ErrorAction SilentlyContinue
 
+///SAM,SYSTEM文件搜索
+Get-ChildItem -Path C:\Windows\system32 -Include SAM -File -Recurse -ErrorAction SilentlyContinue
+Get-ChildItem -Path C:\Windows\system32 -Include SYSTEM -File -Recurse -ErrorAction SilentlyContinue
+
+
 //check history
 cat C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
 
