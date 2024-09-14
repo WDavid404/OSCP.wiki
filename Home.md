@@ -306,8 +306,8 @@ login via winrm
  
 ## PE for linux standalone
 auto enum tool
-`linpeas -a
-` 
+`linpeas -a` --> search keywork "intersting" and "Interesting"
+ 
 manual enum check
 ```
 sudo -l (check what commands current user can run with sudo privilege)
@@ -357,11 +357,8 @@ try `timeout 20 pspy64 -i 1000`
  
   
 ## PE for windows standalone
- whoami /priv
- winpeas
- --->
-find backup (.zip) file
-credential info in registry, etc
+winpeas
+ ---> Search keywork "intersting" and "Interesting",  find backup (.zip) file, credential info in registry, etc
 ```
 systeminfo
 
