@@ -420,9 +420,10 @@ cmdkey /list
 # try to find any saved credentials which is already installed on this machine like ssh putty etc
 https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation#files-and-registry-credentials
 ## Putty Creds
-reg query "HKCU\Software\SimonTatham\PuTTY\Sessions" /s | findstr "HKEY_CURRENT_USER HostName PortNumber UserName PublicKeyFile PortForwardings ConnectionSharing ProxyPassword ProxyUsername" #Check the values saved in each session, user/password could be there
+#Check the values saved in each session, user/password could be there
+reg query "HKCU\Software\SimonTatham\PuTTY\Sessions" 
 ## Putty SSH Host Keys
-reg query HKCU\Software\SimonTatham\PuTTY\SshHostKeys\
+reg query "HKCU\Software\SimonTatham\PuTTY\SshHostKeys\"
 ## SSH Key in registry
 reg query 'HKEY_CURRENT_USER\Software\OpenSSH\Agent\Keys'
 ```
