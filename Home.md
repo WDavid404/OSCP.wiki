@@ -358,7 +358,7 @@ find /home -name .bash_history -exec cat {} \;
 ``` 
 
 try su to switch user to root:   `su root`,   `su` 
-try `timeout 20 pspy64 -i 1000`
+try `timeout 20 ./pspy64 -i 1000`
  
   
 ## PE for windows standalone
