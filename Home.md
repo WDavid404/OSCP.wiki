@@ -322,6 +322,8 @@ winpeas
  ---> Search keywork "intersting" and "Interesting",  find backup (.zip) file, credential info in registry, etc
 ```
 systeminfo
+net user
+net localgroup administrator
 
 ///关键文件查找
 PS C:\Users\dave > Get-ChildItem -Path C:\Users -Include *log*,*backup*,*ini,*.txt,*.pdf,*.xls,*.xlsx,*.doc,*.docx -File -Recurse -ErrorAction SilentlyContinue
