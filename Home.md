@@ -139,7 +139,8 @@ or  when you don't have user info
 
 ```
  
-### If we got a username/password, we can try:
+### If we got one or some username/password, we can try:
+ make a userlist and password list
 - [On kali] netexec (instead of crackmapaexec), impacket-GetNPUsers/GetNPUsers.py, impacket-GetUserSPNs，targetedKerberoast.py, secrets-dump  to get more users' hash info. 
 - [On kali] upload file/ntlm_theft and responder 
 - [In a windows machine] mimikatz, Invoke-Kerberoast.ps1
