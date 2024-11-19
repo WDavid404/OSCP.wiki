@@ -10,8 +10,16 @@
 * Summer2025
 * Spring2025
 * Fall2025
-* info
+password
+password1
+Password1
+Password@123
+password@123
+password2023
+password2024
+password2025
+admin
+administrator
+admin@123
 * administrator
-* discovery
-* maintenance
 * <username>
