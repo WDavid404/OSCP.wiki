@@ -93,7 +93,8 @@ To find subdomin/vhost enumeration
 -→ after finding,  eidt /etc/hosts file and added this subdomain on the same line
 - search for zip, backup files: ` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
 
-Add "X-Forwarded-for:local" and use proxy (burp suite)
+Add "X-Forwarded-for:localhost" and use proxy (burp suite)
+`"X-Forwarded-for:localhost"`
 
 ### get creadentials info
 1. crack username and credentials (hash or password)
