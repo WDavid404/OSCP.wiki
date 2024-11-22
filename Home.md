@@ -276,6 +276,7 @@ auto enum tool
  
 manual enum check
 ```
+id (check if user belong to “docker” or “lxd” group or something)
 sudo -l (check what commands current user can run with sudo privilege)
 cat /etc/passwd | grep bash ()
 cat /etc/crontab (cronjobs running)
@@ -289,7 +290,6 @@ getcap -r / 2>/dev/null (capabilities)
 find / -perm -u=s -type f 2>/dev/null (SUID)
 find / -perm -g=s -type f 2>/dev/null (SGID)
 sudo --version (public exploits)
-id (check for docker and lxd group)
 ls -la /etc/passwd (writable /etc/passwd)
 ls -la /etc/shadow (writeable /etc/shadow)
 ps aux | grep -i "root" --color=auto
