@@ -95,7 +95,9 @@ To find subdomin/vhost enumeration
 - `gobuster vhost -u https://mysite.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt `
 -  `ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://oscp.exam/ -H "Host: FUZZ.oscp.exam" -fw 5338 | grep --color=auto 200`
 -→ after finding,  eidt /etc/hosts file and added this subdomain on the same line
-- search for zip, backup files: ` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
+
+To search for zip, backup files: 
+` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
 
 Add "X-Forwarded-for:localhost" and use proxy (burp suite)
 `"X-Forwarded-for:localhost"`
