@@ -81,8 +81,10 @@ check /robots.txt
 sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
  ` curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt`
 
+### 113 port： Pentesting Ident
+`ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
 
-### feroxbuster/gobuster/ffuf/dirb for http service
+### feroxbuster/gobuster/ffuf/dirb for http web service
 To find sub-dir/page: 
 - `gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.181.221 -t 5 -b 400,403,404`
 - `gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
