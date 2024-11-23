@@ -23,3 +23,10 @@ administrator
 admin@123
 * administrator
 * <username>
+
+
+----------------------------------
+register a new user
+- Email: hacker@email.com
+- Username: hacker
+- Password: pass12345
