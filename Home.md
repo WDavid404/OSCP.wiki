@@ -90,6 +90,7 @@ To find sub-dir/page:
 - `gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
 - 【search file】`gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.131.241:8080 -t 5 -b 400,403,404 -x zip,txt,git`
 - `ffuf -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -t 100 -u http://$IP/FUZZ`
+
 To find subdomin/vhost enumeration
 - `gobuster vhost -u https://mysite.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt `
 -  `ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://oscp.exam/ -H "Host: FUZZ.oscp.exam" -fw 5338 | grep --color=auto 200`
