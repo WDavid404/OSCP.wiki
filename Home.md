@@ -89,7 +89,7 @@ To find sub-dir/page:
 - `gobuster dir -U admin -P admin -w /usr/share/wordlists/dirb/common.txt -u http://192.168.120.73/svn`  (use username and password info)
 - `gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.181.221 -t 5 -b 400,403,404`
 - `gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
-- 【search file】`gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.131.241:8080 -t 5 -b 400,403,404 -x zip,txt,git,md`
+- 【search file】`gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.131.241:8080 -t 5 -b 400,403,404 -x .zip,.txt,.git,.md,.pdf`
 - `ffuf -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -t 100 -u http://$IP/FUZZ`
 ,
 To find subdomin/vhost enumeration
