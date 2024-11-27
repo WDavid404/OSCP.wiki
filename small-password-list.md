@@ -20,6 +20,10 @@ password2023
 password2024
 password2025
 admin
+admin123
+admin1234
+admin12345
+admin123456
 administrator
 admin@123
 * administrator
