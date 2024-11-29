@@ -310,6 +310,9 @@ find / -name cronlog 2>/dev/null          ----- check cron job log info
 find / -writable 2>/dev/null                
 find / -perm -o+w -type f 2>/dev/null | grep /proc -v        --- checck writable files under  /proc dir
 
+### check if there is any config file on the following dirs.
+/var/www/
+
 ### search interesting files
 find / -name *backup*.zip -type f 2>/dev/null
 
