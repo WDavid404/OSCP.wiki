@@ -74,8 +74,9 @@ access web service via browser,
 - check source code:   Title, credentials info,  cms version info, etc
 - check CMS version from Burp suite (response header or body),   help page, etc
 - -- wordpress enumeration:  
-      wpscan --url http://192.168.198.55/shenzi -e ap,at,u --plugins-detection aggressive -t 20
-
+   🌟 wpscan --url http://192.168.198.55/shenzi --enumerate p --plugins-detection aggressive  (only scan the most popular plugins)                   
+   wpscan --url http://192.168.198.55/shenzi -e ap,at,u --plugins-detection aggressive -t 20 (will scan all plugins, very consume time!!!)
+ 
 `
 check /robots.txt
 sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
