@@ -56,7 +56,7 @@ smbclient //192.168.241.175/'Password Audit' --user='V.Ventz%HotelCalifornia194!
 ```
 
 rpc ports:
-- `rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"
+- `rpcclient -U '' -N 192.168.241.175` and input"enumdomusers"`
 
 
 If we succcessfuly login to SMB or FTP
@@ -73,12 +73,13 @@ google for exploit
 access web service via browser, 
 - check source code:   Title, credentials info,  cms version info, etc
 - check CMS version from Burp suite (response header or body),   help page, etc
-- -- wordpress enumeration:  
+- wordpress enumeration:  
     https://github.com/WDavid404/OSCP/issues/5#issuecomment-1872680572
-   🌟 wpscan --url http://192.168.198.55/shenzi --enumerate p --plugins-detection aggressive  (only scan the most popular plugins)                   
-      wpscan --url http://192.168.198.55/shenzi -e ap,at,u --plugins-detection aggressive -t 20 (will scan all plugins, very consume time!!!)
+
+  ` 🌟 wpscan --url http://192.168.198.55/shenzi --enumerate p --plugins-detection aggressive  (only scan the most popular plugins)                   `
+      `wpscan --url http://192.168.198.55/shenzi -e ap,at,u --plugins-detection aggressive -t 20 (will scan all plugins, very consume time!!!)`
  
-`
+
 check /robots.txt
 sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
  ` curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt`
