@@ -336,6 +336,8 @@ find /opt/ofbiz/runtime/data/derby/ofbiz/seg0 -type f -name “*.dat” -exec gr
 #check if credentials stored in .bash_history
 find /home -name .bash_history -exec cat {} \;
 
+### check config files
+/etc/phpmyadmin/config-db.php
 
 ``` 
 
