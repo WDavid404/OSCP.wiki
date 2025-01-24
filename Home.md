@@ -88,13 +88,13 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
 `ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
 
 ### feroxbuster/gobuster/ffuf/dirb for http web service
-To find sub-dir/page: 
-- `gobuster dir -U admin -P admin -w /usr/share/wordlists/dirb/common.txt -u http://192.168.120.73/svn`  (use username and password info)
-- `gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.181.221 -t 5 -b 400,403,404`
-- `gobuster dir -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -u http://$IP:80 -t 42 -b 400,403,404 --exclude-length 2166`
-- 【search file】`gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://192.168.131.241:8080 -t 5 -b 400,403,404 -x .zip,.txt,.git,.md,.pdf`
-- `ffuf -w /usr/share/dirbuster/wordlists/directory-list-lowercase-2.3-medium.txt -t 100 -u http://$IP/FUZZ -fs 0`
-,
+To find sub-dir/file page:
+```
+gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt 
+gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -x php
+gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -t 5 -b 400,403,404 -x .zip,.txt, .git, .md, .pdf
+```
+
 To find subdomin/vhost enumeration
 - `gobuster vhost -u https://mysite.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt `
 -  `ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://oscp.exam/ -H "Host: FUZZ.oscp.exam" -fw 5338 | grep --color=auto 200 -fs 0`
