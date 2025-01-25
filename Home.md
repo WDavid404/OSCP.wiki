@@ -344,7 +344,7 @@ find /home -name .bash_history -exec cat {} \;
 ``` 
 
 try su to switch user to root:   `su root`,   `su` 
-try `timeout 20 ./pspy64 -i 1000`
+try `timeout 120 ./pspy64 -i 1000` (--> 120second)
  
 Abuse some tools to implement `'<username> ALL=(ALL) NOPASSWD: ALL'> /etc/sudoers ` or `chmod u+s /bin/bash`
 ```
