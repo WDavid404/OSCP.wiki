@@ -101,6 +101,7 @@ gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -
 -  `ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://oscp.exam/ -H "Host: FUZZ.oscp.exam" -fw 5338 | grep --color=auto 200 -fs 0`
 -→ after finding,  eidt /etc/hosts file and added this subdomain on the same line
 
+
 ##### 1-3. try to search for zip, backup files: 
 ` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
 
