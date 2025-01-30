@@ -87,30 +87,28 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
 ### 113 port： Pentesting Ident
 `ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
 
-### feroxbuster/gobuster/ffuf/dirb for http web service
-To find sub-dir/file page:
+### HTTP port
+1. feroxbuster/gobuster/ffuf/dirb for http web service
+1-1. try to find sub-dir/file page:
 ```
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt 
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -x php
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -t 5 -b 400,403,404 -x .zip,.txt, .git, .md, .pdf
 ```
 
-To find subdomin/vhost enumeration
+1-2. try to find subdomin/vhost enumeration
 - `gobuster vhost -u https://mysite.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt `
 -  `ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://oscp.exam/ -H "Host: FUZZ.oscp.exam" -fw 5338 | grep --color=auto 200 -fs 0`
 -→ after finding,  eidt /etc/hosts file and added this subdomain on the same line
 
-To search for zip, backup files: 
+1-3. try to search for zip, backup files: 
 ` feroxbuster -u https://oscp.example.com:8443 -k -C 404  -x zip -B`
 
-Add** "X-Forwarded-for:localhost"** and use proxy (burp suite)
+2. Add "X-Forwarded-for:localhost" and use proxy (burp suite) to bypass some restriction web page
 `"X-Forwarded-for:localhost"`
 
-### XXE (XML External Entity) vulnerability
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE foo [ <!ENTITY example SYSTEM "file:///etc/passwd"> ]>
-```
+3. LFI, Xpath, XXE attacks
+https://github.com/WDavid404/OSCP/issues/5#issuecomment-2243034120
 
 ### get creadentials info
 1. crack username and credentials (hash or password)
