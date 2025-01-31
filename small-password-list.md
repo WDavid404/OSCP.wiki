@@ -11,21 +11,21 @@
 * Spring2025
 * Fall2025
 * <company name><year (2023,2024,2025)> 
-password
-password1
-Password1
-Password@123
-password@123
-password2023
-password2024
-password2025
-admin
-admin123
-admin1234
-admin12345
-admin123456
-administrator
-admin@123
+* password
+* password1
+* Password1
+* Password@123
+* password@123
+* password2023
+* password2024
+* password2025
+* admin
+* admin123
+* admin1234
+* admin12345
+* admin123456
+* administrator
+* admin@123
 * administrator
 * <username>
 
