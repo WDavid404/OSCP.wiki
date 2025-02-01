@@ -23,6 +23,10 @@ SNMP (udp 161)
 ```
 snmpwalk -v 2c -c public 192.168.190.149 NET-SNMP-EXTEND-MIB::nsExtendOutputFull
 snmpbulkwalk -c public -v2c 192.168.182.149 . --》 里面包含的信息比autorecon的多。。比如password
+
+## Try snmp-check tool
+snmp-check 192.168.169.42
+
 ```
 
 
