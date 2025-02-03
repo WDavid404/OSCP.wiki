@@ -91,6 +91,10 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
 ### 113 port： Pentesting Ident
 `ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
 
+### 3306 port for mysql
+`mysql -u root -h 192.168.171.74 -p --skip-ssl (try common credential `root:root `)`
+`mysql -u root -h 192.168.193.11 --port 3306 --skip-ssl`
+
 ### HTTP port
 #### 1. feroxbuster/gobuster/ffuf/dirb for http web service
 ##### 1-1. try to find sub-dir/file page:
