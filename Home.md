@@ -20,7 +20,7 @@ in http-title
 -->
 
 ## common ports
-### SNMP (udp 161)
+### 161/udp (SNMP)
 ```
 snmpwalk -v 2c -c public 192.168.190.149 NET-SNMP-EXTEND-MIB::nsExtendOutputFull
 snmpbulkwalk -c public -v2c 192.168.182.149 . --》 里面包含的信息比autorecon的多。。比如password
@@ -30,7 +30,7 @@ snmp-check 192.168.169.42
 
 ```
 
-### 21/tcp FTP
+### 21/tcp (FTP)
 ftp via anonymouse
 - if we can login, try upload a reverse file .
 - the default dic for anonymouse connection is “/var/ftp” → may be useful in LFI attack
@@ -41,7 +41,7 @@ ftp via anonymouse
 - FTP bruteforce for username and password 
 `hydra -C /usr/share/seclists/Passwords/Default-Credentials/ftp-betterdefaultpasslist.txt ftp://192.168.243.183`
 
-### 139, 445/tcp SMB:
+### 139/tcp, 445/tcp (SMB)
 ```
 enum4linux -a target_ip
 smbmap -u null -p "" -H 192.168.198.55 -P 445 -r 2>&1 
@@ -68,7 +68,7 @@ google for exploit
 - e.g. How to exploit port 6667
 
 
-### 22/tcp SSH
+### 22/tcp (SSH)
 SSH brute force (weak password policy)
 ```
 hydra -L user -P /usr/share/wordlists/rockyou.txt ssh://$IP -V 
@@ -81,11 +81,11 @@ nmap -p 22 --script ssh-brute.nse <target> -vvv
 
 ```
 
-### 53/tcp dns:
+### 53/tcp (DNS)
 - `dig axfr @<DNS_IP>`
 
 
-### xfeerdp （port：3389), evil-winrm （port：5985）, vncview (port: 5901), rpcclient (port: 135)
+### 135/tcp(rpcclient), 3389/tcp (xfeerdp), 5985/tcp(evil-winrm), 5901/tcp(vncview)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1775021405
 ```
 Try anonymous access RPC service and enum user
@@ -95,10 +95,10 @@ then,
 input "enumdomusers" command
 ```
 
-### 113 port： Pentesting Ident
+### 113/tcp (Ident)
 `ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
 
-### 3306 port for mysql
+### 3306/tcp (mysql)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2036961705
 ```
 mysql -u root -h 192.168.171.74 -p --skip-ssl (try common credential root:root)
@@ -157,12 +157,16 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2096001093
 - steghide extract -sf filename.jpg
 ```
 
-###  decode secret file or string:   cat secret.txt | base64 -d
-
 
 ## Active Directory 
-### many tool:
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2009579377
+- [On kali] ldapsearch for 389/tcp enumeration
+- [On kali] Responder tool to get NTML hash info
+- [On kali] upload file/ntlm_theft and responder 
+-  [On kali] kerbrute:  Kerberos pre-auth bruteforcing 
+- [On kali] netexec (instead of crackmapaexec), impacket-GetNPUsers/GetNPUsers.py,  impacket-GetUserSPNs，targetedKerberoast.py, secrets-dump  to get more users' hash info. 
+- [On kali] impacket-psexec: login to the host as admin
+- [On kali] impacket-mssqlclient 
 
 ### bloodhound
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2266691234
@@ -411,3 +415,9 @@ login via winrm
  login to MSSQL server:
 `impacket-mssqlclient oscp.exam/sql_svc:Dolphin1@10.10.209.148 -windows-auth `
   
+5.How to create a Silver Ticket
+https://github.com/WDavid404/PG-Box/issues/59#issuecomment-2283040937
+https://github.com/WDavid404/OSCP/issues/23#issuecomment-1958975629
+
+6. How to create a golden Ticket (for persistence, after we got AD cred)
+https://github.com/WDavid404/OSCP/issues/24#issuecomment-1960660170
