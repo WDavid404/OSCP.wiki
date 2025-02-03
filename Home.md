@@ -372,12 +372,26 @@ https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation
 ## Active Directory env
 
 ```
+### get current domain info
+PS C:\Users\stephanie> [System.DirectoryServices.ActiveDirectory.Domain]::GetCurrentDomain()
+or 
+PS C:\Users\stephanie> ([adsi]'').distinguishedName
+
+
+### user
 net user /domain
 net user <username>
 
 net user <username> <password> /add /domain
 
 net group "<groupname>" /add <username>
+
+### change user's password
+net user <username> <new password>  --> for local user
+net user <username> <new password> /domain --> for domain user
+
+### delete a user from group
+net group <groupname> <username> /del /domain
 
 ```
 
