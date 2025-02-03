@@ -96,6 +96,7 @@ sometimes, we need to bypass user-agent restirction (e.g. only search engine can
 mysql -u root -h 192.168.171.74 -p --skip-ssl (try common credential root:root)
 mysql -u root -h 192.168.193.11 --port 3306 --skip-ssl
 ```
+more info: https://github.com/WDavid404/OSCP/issues/5#issuecomment-2036961705
 
 ### HTTP port
 #### 1. feroxbuster/gobuster/ffuf/dirb for http web service
