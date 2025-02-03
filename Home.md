@@ -370,6 +370,18 @@ https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation
 
 
 ## Active Directory env
+
+```
+net user /domain
+net user <username>
+
+net user <username> <password> /add /domain
+
+net group "<groupname>" /add <username>
+
+```
+
+
 To get more hash info ---> mimikatz tool and Rubeus.exe
 ```
 powershell -ep bypass
@@ -414,10 +426,15 @@ login via winrm
 ` 
  login to MSSQL server:
 `impacket-mssqlclient oscp.exam/sql_svc:Dolphin1@10.10.209.148 -windows-auth `
+
+5. Run as administrator
+Using PsExec, PsExec.exe, Runas, Invoke-RunasCs.ps1
+https://github.com/WDavid404/OSCP/issues/5#issuecomment-2271228147
+
   
-5.How to create a Silver Ticket
+### How to create a Silver Ticket
 https://github.com/WDavid404/PG-Box/issues/59#issuecomment-2283040937
 https://github.com/WDavid404/OSCP/issues/23#issuecomment-1958975629
 
-6. How to create a golden Ticket (for persistence, after we got AD cred)
+### How to create a golden Ticket (for persistence, after we got AD cred)
 https://github.com/WDavid404/OSCP/issues/24#issuecomment-1960660170
