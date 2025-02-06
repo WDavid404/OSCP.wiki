@@ -176,7 +176,9 @@ Note:
 
 ### wordpress scan
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1872680572
-
+```
+wpscan --url http://192.168.50.244 -e u,p --plugins-detection aggressive
+```
 
 ### get extra info from pdf, photos
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2096001093
