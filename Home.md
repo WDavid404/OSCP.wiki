@@ -125,6 +125,13 @@ such as Title, credentials info,  cms version info, etc
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1870327729
 #### 1. try to find sub-dir/file page:
 ```
+--wordlist---
+/usr/share/wordlists/dirb/common.txt (1st choice)
+/usr/share/seclists/Discovery/Web-Content/big.txt (2nd try)
+/usr/share/wordlists/seclists/Discovery/Web-Content/quickhits.txt （3rd-1 也需要的）
+/usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt (3rd-2 try)
+
+---common usage---
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt 
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -x php
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -t 5 -b 400,403,404 -x .zip,.txt, .git, .md, .pdf
