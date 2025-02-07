@@ -170,7 +170,7 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
 ```
 e.g.
-'OR '' = '
+'OR 1=1 #
 ```
 
 3. 生成wordlist进行bruteforce
