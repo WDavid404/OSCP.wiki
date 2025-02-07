@@ -101,6 +101,7 @@ input "enumdomusers" command
 ### 3306/tcp (mysql)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2036961705
 ```
+//try access without password
 mysql -u root -h 192.168.171.74 -p --skip-ssl (try common credential root:root)
 mysql -u root -h 192.168.193.11 --port 3306 --skip-ssl
 
