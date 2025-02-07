@@ -41,6 +41,13 @@ ftp via anonymouse
 - FTP bruteforce for username and password 
 `hydra -C /usr/share/seclists/Passwords/Default-Credentials/ftp-betterdefaultpasslist.txt ftp://192.168.243.183`
 
+
+### 22/tcp (SSH)
+```
+ssh -i id_rsa -p 2222 dave@192.168.50.201 -t "bash --noprofile"
+```
+遇到bash command restriction问题：https://github.com/WDavid404/OSCP/issues/5#issuecomment-2493492534
+
 ### 139/tcp, 445/tcp (SMB)
 ```
 enum4linux -a target_ip
