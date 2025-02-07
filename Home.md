@@ -106,6 +106,8 @@ input "enumdomusers" command
 
 ### 113/tcp (Ident)
 `ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
+![image](https://github.com/user-attachments/assets/0db75d06-cde8-40e3-8b73-2d583b049f44)
+https://github.com/WDavid404/PG-Box/issues/63
 
 ### 3306/tcp (mysql)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2036961705
