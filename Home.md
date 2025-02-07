@@ -169,10 +169,15 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 2. 尝试bypass方法 or SQL injection
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
 ```
-e.g.
-'password[]='
+<username>' OR 1=1 #
 'OR '' = '
-'OR 1=1 #
+<username>'--
+' union select 1, '<user-fieldname>', '<pass-fieldname>' 1--
+'OR 1=1--
+
+需要用到BurpSuite（条件：代码里用到了strcmp命令，比如`if(strcmp($PASSWORD, $_GET['password']) == 0)`这类的语句）
+'password[]='
+
 ```
 
 3. 生成wordlist进行bruteforce
