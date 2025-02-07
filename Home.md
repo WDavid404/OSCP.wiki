@@ -124,6 +124,22 @@ then,
 [target] UPDATE wp_users SET user_pass="827ccb0eea8a706c4c34a16891f84e7b" where id=1;
 ```
 
+## 2049/tcp (NFS)
+https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2288781637
+```
+showmount -e 192.168.183.184
+--->
+Export list for 192.168.183.184:
+/srv/nfs4/backups *
+/srv/nfs4         *
+
+then, mount on /backups and view the files present
+$ sudo mount -t nfs 192.168.183.184:/srv/nfs4/backups ~/pg/linux/charlotte/mnt/ -o nolock
+$ cd mnt
+$ ls -la  
+.. 
+```
+
 
 ## HTTP port
 ### check robots.txt
