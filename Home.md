@@ -168,8 +168,10 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 
 2. 尝试bypass方法
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
-`e.g.`
-`'OR '' = '`
+```
+e.g.
+'OR '' = '
+```
 
 3. 生成wordlist进行bruteforce
 Note：生成的wordlist也可以同时作为username list和password list使用。
