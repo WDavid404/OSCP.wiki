@@ -219,7 +219,7 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
 'OR 1=1--
 
 需要用到BurpSuite（条件：代码里用到了strcmp命令，比如`if(strcmp($PASSWORD, $_GET['password']) == 0)`这类的语句）
-'password[]='
+password[]=‘’
 
 ```
 
