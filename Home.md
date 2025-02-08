@@ -253,6 +253,7 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2096001093
 
 
 ## Active Directory 
+### common tools
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2009579377
 - [On kali] ldapsearch for 389/tcp enumeration
 - [On kali] Responder tool to get NTML hash info
