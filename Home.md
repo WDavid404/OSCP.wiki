@@ -94,6 +94,13 @@ google for exploit
 `dig axfr @<DNS_IP>`
 
 
+### 113/tcp (Ident)
+`ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
+
+![image](https://github.com/user-attachments/assets/0db75d06-cde8-40e3-8b73-2d583b049f44)
+https://github.com/WDavid404/PG-Box/issues/63
+
+
 ### 135/tcp(rpcclient), 3389/tcp (xfeerdp), 5985/tcp(evil-winrm), 5901/tcp(vncview)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1775021405
 ```
@@ -104,11 +111,25 @@ then,
 input "enumdomusers" command
 ```
 
-### 113/tcp (Ident)
-`ident-user-enum 192.168.202.60 22 53 113 5432 8080 10000 (---> use ports those are openning on the target host)`
+### 873/tcp (Rsync)
+https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2290436865
 
-![image](https://github.com/user-attachments/assets/0db75d06-cde8-40e3-8b73-2d583b049f44)
-https://github.com/WDavid404/PG-Box/issues/63
+
+### 2049/tcp (NFS)
+https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2288781637
+```
+showmount -e 192.168.183.184
+--->
+Export list for 192.168.183.184:
+/srv/nfs4/backups *
+/srv/nfs4         *
+
+then, mount on /backups and view the files present
+$ sudo mount -t nfs 192.168.183.184:/srv/nfs4/backups ~/pg/linux/charlotte/mnt/ -o nolock
+$ cd mnt
+$ ls -la  
+.. 
+```
 
 ### 3306/tcp (mysql)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2036961705
@@ -127,26 +148,6 @@ echo -n '12345' |md5sum; echo " "
 then,
 [target] UPDATE wp_users SET user_pass="827ccb0eea8a706c4c34a16891f84e7b" where id=1;
 ```
-
-## 873/tcp (Rsync)
-https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2290436865
-
-## 2049/tcp (NFS)
-https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2288781637
-```
-showmount -e 192.168.183.184
---->
-Export list for 192.168.183.184:
-/srv/nfs4/backups *
-/srv/nfs4         *
-
-then, mount on /backups and view the files present
-$ sudo mount -t nfs 192.168.183.184:/srv/nfs4/backups ~/pg/linux/charlotte/mnt/ -o nolock
-$ cd mnt
-$ ls -la  
-.. 
-```
-
 
 ## HTTP port
 ### check robots.txt
