@@ -128,6 +128,9 @@ then,
 [target] UPDATE wp_users SET user_pass="827ccb0eea8a706c4c34a16891f84e7b" where id=1;
 ```
 
+## 873/tcp (Rsync)
+https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2290436865
+
 ## 2049/tcp (NFS)
 https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2288781637
 ```
