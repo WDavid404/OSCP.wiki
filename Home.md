@@ -177,7 +177,7 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-1870327729
 
 ---common usage---
 gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt 
-gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -t 5 -b 400,403,404 -x ".php, .zip,.txt, .git, .md, .pdf"  (注意：-x的参数必须要有双引号)
+gobuster dir -u http://192.168.50.242 -w /usr/share/wordlists/dirb/common.txt  -t 5 -b 400,403,404 -x ".php,.zip,.txt,.git,.md,.pdf"  (注意：-x的参数必须要有双引号. 而且冒号里面不能有空格)
 ```
 #### 1-2. try to find subdomin/vhost enumeration
 ```
