@@ -236,6 +236,16 @@ Note:
 --url -> target url
 ```
 
+### 遇到comment或blog提交项目
+```
+<script>alert(1)</script>
+<img src="" onerror="alert(document.cookie)">
+<?php phpinfo(); ?>
+{{7*7}}
+7*7
+```
+
+
 ### wordpress scan
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1872680572
 ```
