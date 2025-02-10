@@ -64,7 +64,11 @@ nmap -p 22 --script ssh-brute.nse <target> -vvv
 
 
 ### 53/tcp (DNS)
-`dig axfr @<DNS_IP>`
+```
+dig  @<Target IP> -x <Target IP>
+dig axfr @<DNS_IP>
+```
+
 
 
 ### 113/tcp (Ident)
@@ -160,9 +164,9 @@ curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt
 
 ### check the source code of web page
 - check such as Title, Tab page title (别忘了把滚动条划到最底端)
-- credentials info
+- credentials info (--> search "password"?)
 - cms version info
-- sub-domain URL 
+- sub-domain URL (--> search with a known domain info)
 
 
 #### check CMS
