@@ -159,7 +159,11 @@ curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt
 ```
 
 ### check the source code of web page
-such as Title, credentials info,  cms version info, etc
+- check such as Title, Tab page title (别忘了把滚动条划到最底端)
+- credentials info
+- cms version info
+- sub-domain URL 
+
 
 #### check CMS
 - check CMS version from Burp suite (response header or body),   help page, etc
