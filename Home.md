@@ -66,8 +66,12 @@ nmap -p 22 --script ssh-brute.nse <target> -vvv
 ### 53/tcp (DNS)
 ```
 dig  @<Target IP> -x <Target IP>
-dig axfr @<DNS_IP>
+--> get domain name
+
+dig axfr @<Target_IP> <domain name>
+--> get more subdomain info
 ```
+Case: https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2295267856
 
 
 
