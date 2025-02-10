@@ -308,7 +308,13 @@ one example:
 
 ## PE for linux standalone
 auto enum tool
-`linpeas -a` --> search keywork "intersting" and "Interesting"
+```
+linpeas -a
+
+Afterwards,
+--> search keyword: "intersting" and "Interesting"
+--> search keyword: backup (e.g. "/var/backups/sendmail.php.bak")
+```
  
 manual enum check
 ```
@@ -341,6 +347,9 @@ such as /var/www/html/wp-config.php file
 
 ### search interesting files
 find / -name *backup*.zip -type f 2>/dev/null
+
+ls -al /var/backups/
+--> maybe found some files. e.g. "/var/backups/sendmail.php.bak"
 
 cd /home
 #grep -rnH "password" .
