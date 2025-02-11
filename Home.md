@@ -96,6 +96,7 @@ input "enumdomusers" command
 ### 139/tcp, 445/tcp (SMB)
 ```
 enum4linux -a target_ip
+smbclient -L //<IP> (to list share folder)
 smbmap -u null -p "" -H 192.168.198.55 -P 445 -r 2>&1 
 crackmapexec smb 192.168.50.242 --shares
 
