@@ -169,7 +169,7 @@ curl  --user-agent “Google/1.0” <IP>:<port>/robots.txt
 ### check the source code of web page
 - check such as Title, Tab page title (别忘了把滚动条划到最底端)
 - credentials info (--> search "password"?)
-- cms version info
+- cms version info (--> sometime, we can read version info from URL path. e.g. "http://IP/exhibitor/【v1】/ui/index.html")
 - sub-domain URL (--> search with a known domain info)
 
 
