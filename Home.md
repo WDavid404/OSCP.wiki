@@ -323,6 +323,8 @@ Afterwards,
  
 manual enum check
 ```
+先试着用username作为password，‘su <username>’一下试试
+
 id (check if user belong to “docker” or “lxd” group or something)
 sudo -l (check what commands current user can run with sudo privilege)
 cat /etc/passwd | grep bash ()
