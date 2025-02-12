@@ -493,6 +493,8 @@ PS C:\Users\dave> Get-LocalGroupMember administrators
 
 PS C:\Users\dave> Get-History
 PS C:\Users\dave> (Get-PSReadlineOption).HistorySavePath
+
+## using icacls <folder or file>
 PS C:\Users\dave> icacls "C:\xampp\apache\bin\httpd.exe"
 PS C:\Users\dave> icacls "C:\Program Files"
 PS C:\Users\dave> Restart-Service BetaService
