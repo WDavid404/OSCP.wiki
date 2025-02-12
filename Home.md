@@ -2,7 +2,7 @@ Welcome to the OSCP wiki!
 ----------------------------
 # autoscan at first
 `sudo env "PATH=$PATH" autorecon 192.168.195.248`
-(meanwhile, try “ `rustscan -a <IP> -- -sV -A `”)
+(Another method: try “ `rustscan -a <IP> -- -sV -A `”)
 
 see nmap port report:
 find 
@@ -17,8 +17,6 @@ in http-title
 ```
 
 # initial recon
--->
-
 ## common ports
 ### 161/udp (SNMP)
 ```
