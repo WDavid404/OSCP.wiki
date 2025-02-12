@@ -129,6 +129,25 @@ google for exploit
 - e.g. How to exploit port 6667
 
 
+### 143/tcp, 993/tcp (imap)
+```
+nc 192.168.120.132 143
+
+/// If the server supports NTLM auth (Windows) you can obtain sensitive info (versions):
+root@kali: telnet example.com 143
+* OK The Microsoft Exchange IMAP4 service is ready.
+>> a1 AUTHENTICATE NTLM
++
+>> TlRMTVNTUAABAAAAB4IIAAAAAAAAAAAAAAAAAAAAAAA=
++ TlRMTVNTUAACAAAACgAKADgAAAAFgooCBqqVKFrKPCMAAAAAAAAAAEgASABCAAAABgOAJQAAAA9JAEkAUwAwADEAAgAKAEkASQBTADAAMQABAAoASQBJAFMAMAAxAAQACgBJAEkAUwAwADEAAwAKAEkASQBTADAAMQAHAAgAHwMI0VPy1QEAAAAA
+
+///nmap scan
+Use nmap plugin imap-ntlm-info.nse
+
+```
+https://book.hacktricks.wiki/en/network-services-pentesting/pentesting-imap.html
+
+
 ### 873/tcp (Rsync)
 https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2290436865
 
