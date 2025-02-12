@@ -131,6 +131,7 @@ google for exploit
 
 ### 143/tcp, 993/tcp (imap)
 ```
+///Banner grabbing
 nc 192.168.120.132 143
 
 /// If the server supports NTLM auth (Windows) you can obtain sensitive info (versions):
