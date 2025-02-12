@@ -480,6 +480,7 @@ PS C:\Users\dave> Get-CimInstance -ClassName win32_service | Where-Object {$_.Na
 wmic service get name,pathname |  findstr /i /v "C:\Windows\\" | findstr /i /v """    
 
 ## schedule task  task一览
+PS > tasklist 
 PS C:\Users\steve> schtasks /query /fo LIST /v | select-string "Task To Run:"
 PS c:\users\steve> get-scheduledtask
 
