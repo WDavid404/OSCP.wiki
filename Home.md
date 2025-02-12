@@ -101,17 +101,19 @@ input "enumdomusers" command
 
 ### 139/tcp, 445/tcp (SMB)
 ```
+///vuln scan
+nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan <target IP>
+
+///recon
 enum4linux -a target_ip
 smbclient -L //<IP> (to list share folder)
 smbmap -u null -p "" -H 192.168.198.55 -P 445 -r 2>&1 
 crackmapexec smb 192.168.50.242 --shares
 
-nmap -script smb-vuln* -p 139,445 -oN smb-vuln-scan $IP
-
 crackmapexec smb 192.168.50.242 -u john -p "password#12" --shares
 smbclient //active.htb/Replication  (access a share dir as anonymous user)
 
-To list all files on a shared dir(e.g. Password Audit)
+///To list all files on a shared dir(e.g. Password Audit)
 smbclient //192.168.241.175/'Password Audit' --user='V.Ventz%HotelCalifornia194!' -c 'recurse;ls'
 ```
 
