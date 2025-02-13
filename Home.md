@@ -411,6 +411,8 @@ find /home -name .bash_history -exec cat {} \;
 ### check config files
 /etc/phpmyadmin/config-db.php
 
+### check mail files
+ls -al /var/spool/mail/
 
 ### pspy64
 try `timeout 180 ./pspy64 -i 1000` (--> will monitor 180seconds)
