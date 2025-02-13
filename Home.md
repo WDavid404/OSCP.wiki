@@ -71,7 +71,7 @@ nmap -p 22 --script ssh-brute.nse <target> -vvv
 ### 25/tcp (SMTP)
 https://github.com/WDavid404/PG-Box/issues/14
 ```
-OpenSMTPD 2.0.0 --> REC exploit
+OpenSMTPD v2.0.0 --> REC exploit
 ```
 
 ### 53/tcp (DNS)
