@@ -288,12 +288,12 @@ common cases:
 
 
 
-### 当遇到login画面，我们有三个思路
-#### 1，尝试default credential
+### 场景：当遇到login画面时
+#### 思路1，尝试default credential
 (1) google “<service name> default credentials”
 (2) https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 
-#### 2. 尝试bypass方法 or SQL injection
+#### 思路2. 尝试bypass方法 or SQL injection
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
 ```
 <username>' OR 1=1 #
@@ -307,8 +307,8 @@ password[]=‘’
 
 ```
 
-#### 3. 生成wordlist进行bruteforce
-Note：生成的wordlist也可以同时作为username list和password list使用。
+#### 思路3. 生成wordlist进行bruteforce
+提示：生成的wordlist也可以同时作为username list和password list使用。
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1914520712
 ```
 case1:
@@ -325,7 +325,7 @@ Note:
 --url -> target url
 ```
 
-### 遇到comment或blog提交项目
+### 场景：遇到comment或blog提交项目
 ```
 <script>alert(1)</script>
 <img src="" onerror="alert(document.cookie)">
@@ -334,7 +334,7 @@ Note:
 7*7
 ```
 
-### 当web服务或API支持upload文件的时候
+### 场景：当web服务或API支持upload文件的时候
 #### 思路1. 上传reverse shell文件，但是需要找到可以执行这个文件的path
 #### 思路2. 上传authorized_keys到某user的.ssh目录下
 
