@@ -646,6 +646,8 @@ login via winrm
 Using PsExec, PsExec.exe, Runas, Invoke-RunasCs.ps1
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2271228147
 
+### Group Managed Service Account (gMSA)
+https://github.com/WDavid404/OSCP/issues/35#issuecomment-2658080677
   
 ### How to create a Silver Ticket
 https://github.com/WDavid404/PG-Box/issues/59#issuecomment-2283040937
