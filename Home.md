@@ -212,6 +212,7 @@ e.g. postgres=# \c confluence
 confluence=# select * from cwd_user;
 select version();  ## get version info
 ```
+Nibbles box: https://github.com/WDavid404/PG-Box/issues/67
 
 
 ## HTTP port
