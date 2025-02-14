@@ -267,7 +267,8 @@ common cases:
 
 ### 当遇到login画面，我们有三个思路
 #### 1，尝试default credential
-https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
+(1) google “<service name> default credentials”
+(2) https://github.com/WDavid404/OSCP/issues/5#issuecomment-2599371086
 
 #### 2. 尝试bypass方法 or SQL injection
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2600825055
