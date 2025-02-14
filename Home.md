@@ -334,6 +334,9 @@ Note:
 7*7
 ```
 
+### 当web服务或API支持upload文件的时候
+#### 思路1. 上传reverse shell文件，但是需要找到可以执行这个文件的path
+#### 思路2. 上传authorized_keys到某user的.ssh目录下
 
 ### wordpress scan
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-1872680572
