@@ -202,6 +202,18 @@ then,
 [target] UPDATE wp_users SET user_pass="827ccb0eea8a706c4c34a16891f84e7b" where id=1;
 ```
 
+### 5432/tcp postgresql
+```
+psql -h 192.168.50.63 -p 5432 -U postgres (try login with postgres:postgres)
+postgres=# \l --》 list databases
+postgres=# \c <DB name>  --> connect to the database
+e.g. postgres=# \c confluence
+\dt --> show tables
+confluence=# select * from cwd_user;
+select version();  ## get version info
+```
+
+
 ## HTTP port
 ### check robots.txt
 Note: sometimes, we need to bypass user-agent restirction (e.g. only search engine can access robots.txt):
