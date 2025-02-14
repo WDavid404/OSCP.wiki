@@ -88,8 +88,6 @@ Case: https://github.com/WDavid404/PG-Box/issues/48#issuecomment-2295267856
 ### 88/tcp (Kerberos)
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2009579377
 ```
-//kerbrute
-
 ~/Downloads/OSCP-Tools/kerbrute/kerbrute_linux_arm64  userenum --domain "hutch.offsec" --dc 192.168.169.165   /usr/share/seclists/Usernames/xato-net-10-million-usernames.txt -t 100 
 
 ```
