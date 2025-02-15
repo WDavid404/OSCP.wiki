@@ -36,3 +36,11 @@ register a new user
 - Email: hacker@email.com
 - Username: hacker
 - Password: pass12345
+
+
+------------username---------------------
+administrator
+root
+guest
+info
+offsec
