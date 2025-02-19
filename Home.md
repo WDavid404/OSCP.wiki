@@ -587,6 +587,9 @@ https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation
 ## Active Directory env
 
 ```
+### Add domain info to /etc/hosts
+Add DC domain into /etc/hosts
+
 ### get current domain info
 PS C:\Users\stephanie> [System.DirectoryServices.ActiveDirectory.Domain]::GetCurrentDomain()
 or 
