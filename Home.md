@@ -587,6 +587,10 @@ https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation
 ## Active Directory env
 
 ```
+### enable RDP mode
+netexec smb <IP> -u <username> -p <password>  -M rdp -o ACTION=enable   
+
+
 ### Add domain info to /etc/hosts
 Add DC domain into /etc/hosts
 
