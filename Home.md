@@ -354,6 +354,7 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2096001093
 
 
 ## Active Directory 
+### ！Add DC domain into /etc/hosts！
 ### common tools
 https://github.com/WDavid404/OSCP/issues/5#issuecomment-2009579377
 - [On kali] ldapsearch for 389/tcp enumeration
@@ -587,12 +588,11 @@ https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation
 ## Active Directory env
 
 ```
+### ！Add DC info to /etc/hosts！
+Add DC domain into /etc/hosts
+
 ### enable RDP mode
 netexec smb <IP> -u <username> -p <password>  -M rdp -o ACTION=enable   
-
-
-### Add domain info to /etc/hosts
-Add DC domain into /etc/hosts
 
 ### get current domain info
 PS C:\Users\stephanie> [System.DirectoryServices.ActiveDirectory.Domain]::GetCurrentDomain()
