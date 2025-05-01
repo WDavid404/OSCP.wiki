@@ -352,6 +352,14 @@ https://github.com/WDavid404/OSCP/issues/5#issuecomment-2096001093
 - steghide extract -sf filename.jpg
 ```
 
+## Password crash for files
+https://github.com/WDavid404/Note_tryhackme/issues/6#issuecomment-2272862342
+- pdf2john
+- zip2john
+- ssh2john
+- keychians2john
+etc
+
 
 ## Active Directory 
 ### ！Add DC domain into /etc/hosts！
